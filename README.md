@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Rhode Island
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Rhode Island, United States, which global-law reads at `united-states/rhode-island-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Rhode Island, United States, which global-law reads at `united-states/rhode-island/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Rhode Island in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 1,982 decisions from 1716-01-01 to the end of the source (R.I. Dec., Rec. V.A. Ct. (R.I.), Super. Ct. (R.I.)).
